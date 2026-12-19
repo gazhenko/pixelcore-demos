@@ -1,0 +1,4408 @@
+{
+ "version": 1,
+ "size": [
+  480,
+  270
+ ],
+ "scene": [
+  480,
+  270
+ ],
+ "seed": 1,
+ "tones": "local",
+ "source": {
+  "kind": "brief"
+ },
+ "palette": {
+  "colors": [
+   658200,
+   1184810,
+   1842748,
+   2566480,
+   3355742,
+   4079208,
+   4868210,
+   1447967,
+   2501172,
+   3751499,
+   5198948,
+   6843516,
+   8750998,
+   1776674,
+   2961208,
+   4408916,
+   6053742,
+   7830152,
+   2369070,
+   4079948,
+   6053996,
+   8290700,
+   10658988,
+   2761756,
+   4865840,
+   7101510,
+   9469022,
+   11705466,
+   2760742,
+   4732476,
+   6967896,
+   9334902,
+   11571862,
+   987417,
+   1711401,
+   2566970,
+   3619918,
+   4870244,
+   1445643,
+   2759957,
+   4468767,
+   6440752,
+   8676422,
+   2493712,
+   4528154,
+   6957092,
+   9322034,
+   793634,
+   1520184,
+   2443856,
+   3696232,
+   3027000,
+   5263964,
+   8027270,
+   10790574,
+   723984,
+   1645346,
+   2764086,
+   4080204,
+   855831,
+   1448486,
+   2238520,
+   6960144,
+   11690526,
+   15243326,
+   16762484,
+   16771256,
+   7898282,
+   11451612,
+   14542584,
+   16185855,
+   1119000,
+   1711398,
+   2501174,
+   3422794,
+   657676,
+   1446682,
+   2367270,
+   3419184,
+   4865596
+  ],
+  "ramps": {
+   "sky": [
+    658200,
+    1184810,
+    1842748,
+    2566480,
+    3355742,
+    4079208,
+    4868210
+   ],
+   "stone": [
+    1447967,
+    2501172,
+    3751499,
+    5198948,
+    6843516,
+    8750998
+   ],
+   "cobble": [
+    1776674,
+    2961208,
+    4408916,
+    6053742,
+    7830152
+   ],
+   "plGrey": [
+    2369070,
+    4079948,
+    6053996,
+    8290700,
+    10658988
+   ],
+   "plOchre": [
+    2761756,
+    4865840,
+    7101510,
+    9469022,
+    11705466
+   ],
+   "plRose": [
+    2760742,
+    4732476,
+    6967896,
+    9334902,
+    11571862
+   ],
+   "slate": [
+    987417,
+    1711401,
+    2566970,
+    3619918,
+    4870244
+   ],
+   "wood": [
+    1445643,
+    2759957,
+    4468767,
+    6440752,
+    8676422
+   ],
+   "red": [
+    2493712,
+    4528154,
+    6957092,
+    9322034
+   ],
+   "teal": [
+    793634,
+    1520184,
+    2443856,
+    3696232
+   ],
+   "white": [
+    3027000,
+    5263964,
+    8027270,
+    10790574
+   ],
+   "iron": [
+    723984,
+    1645346,
+    2764086,
+    4080204
+   ],
+   "glass": [
+    855831,
+    1448486,
+    2238520
+   ],
+   "warm": [
+    6960144,
+    11690526,
+    15243326,
+    16762484,
+    16771256
+   ],
+   "cool": [
+    7898282,
+    11451612,
+    14542584,
+    16185855
+   ],
+   "head": [
+    1119000,
+    1711398,
+    2501174,
+    3422794
+   ],
+   "fore": [
+    657676,
+    1446682,
+    2367270,
+    3419184,
+    4865596
+   ]
+  }
+ },
+ "planes": [
+  {
+   "name": "fore",
+   "depth": -1,
+   "value": [
+    3,
+    16
+   ]
+  },
+  {
+   "name": "play",
+   "depth": 0,
+   "value": [
+    6,
+    72
+   ]
+  },
+  {
+   "name": "mid",
+   "depth": 0.5,
+   "value": [
+    12,
+    55
+   ]
+  },
+  {
+   "name": "far",
+   "depth": 1,
+   "value": [
+    18,
+    45
+   ]
+  },
+  {
+   "name": "sky",
+   "depth": 1,
+   "value": [
+    10,
+    35
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "id": "sky",
+   "plane": "sky",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0,
+     1,
+     0.548
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "ramp": "sky",
+    "cast": "none"
+   }
+  },
+  {
+   "id": "headland",
+   "plane": "far",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.26,
+      0.548
+     ],
+     [
+      0.3,
+      0.49
+     ],
+     [
+      0.38,
+      0.46
+     ],
+     [
+      0.47,
+      0.44
+     ],
+     [
+      0.56,
+      0.435
+     ],
+     [
+      0.63,
+      0.425
+     ],
+     [
+      0.7,
+      0.41
+     ],
+     [
+      0.74,
+      0.415
+     ],
+     [
+      0.8,
+      0.4
+     ],
+     [
+      0.86,
+      0.385
+     ],
+     [
+      0.93,
+      0.36
+     ],
+     [
+      1,
+      0.35
+     ],
+     [
+      1,
+      0.548
+     ]
+    ]
+   },
+   "form": {
+    "kind": "relief",
+    "facet": {
+     "cell": 0.06
+    }
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.04,
+     "kind": "clumps"
+    },
+    "cast": "none",
+    "ramp": "head",
+    "body": 2
+   }
+  },
+  {
+   "id": "breakwater",
+   "plane": "far",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5,
+     0.522,
+     0.5,
+     0.026
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "pitch": 25,
+    "facet": {
+     "cell": 0.03
+    }
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.022,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 3
+   }
+  },
+  {
+   "id": "lh_tower",
+   "plane": "far",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.848,
+      0.524
+     ],
+     [
+      0.854,
+      0.262
+     ],
+     [
+      0.876,
+      0.262
+     ],
+     [
+      0.882,
+      0.524
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder",
+    "bands": 4
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.03,
+     "kind": "grain"
+    },
+    "cast": "none",
+    "ramp": "white",
+    "body": 3
+   }
+  },
+  {
+   "id": "lh_band",
+   "plane": "far",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.85,
+      0.4
+     ],
+     [
+      0.88,
+      0.4
+     ],
+     [
+      0.8808,
+      0.43
+     ],
+     [
+      0.8492,
+      0.43
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder",
+    "bands": 4
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 3
+   }
+  },
+  {
+   "id": "lh_gallery",
+   "plane": "far",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.849,
+     0.256,
+     0.032,
+     0.008
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "iron",
+    "body": 2
+   }
+  },
+  {
+   "id": "lh_lamp",
+   "plane": "far",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.8565,
+     0.227,
+     0.017,
+     0.029
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 120,
+    "cast": "none",
+    "ramp": "cool",
+    "body": 2
+   }
+  },
+  {
+   "id": "lh_cap",
+   "plane": "far",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.852,
+      0.228
+     ],
+     [
+      0.865,
+      0.206
+     ],
+     [
+      0.878,
+      0.228
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cone"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "iron",
+    "body": 2
+   }
+  },
+  {
+   "id": "h0",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      -0.006,
+      0.482
+     ],
+     [
+      0.001,
+      0.23
+     ],
+     [
+      0.081,
+      0.23
+     ],
+     [
+      0.074,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.028,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "plGrey",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h0_roof",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      -0.004,
+      0.233
+     ],
+     [
+      0.086,
+      0.233
+     ],
+     [
+      0.082,
+      0.1628
+     ],
+     [
+      0.003,
+      0.1628
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "pitch": 50
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.018,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h0_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.05859999999999999,
+     0.11656670951098207,
+     0.014,
+     0.058269865293987096
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h0_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.062099999999999995,
+     0.10856670951098207,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h0_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0069,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h0r0b",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.0494,
+     0.392,
+     0.0125,
+     0.03
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "h0r1a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0114,
+     0.32,
+     0.0125,
+     0.03
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h0r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0514,
+     0.32,
+     0.0125,
+     0.03
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h0r2a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0142,
+     0.2595,
+     0.0106,
+     0.0225
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h0r2b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0542,
+     0.2595,
+     0.0106,
+     0.0225
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.074,
+      0.482
+     ],
+     [
+      0.065,
+      0.16
+     ],
+     [
+      0.111,
+      0.0728
+     ],
+     [
+      0.157,
+      0.16
+     ],
+     [
+      0.166,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -26
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.03,
+     "kind": "grain"
+    },
+    "cast": "none",
+    "ramp": "plOchre",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h1_roofL",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.059,
+      0.164
+     ],
+     [
+      0.111,
+      0.0668
+     ],
+     [
+      0.111,
+      0.0808
+     ],
+     [
+      0.069,
+      0.1696
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h1_roofR",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.111,
+      0.0668
+     ],
+     [
+      0.163,
+      0.164
+     ],
+     [
+      0.153,
+      0.1696
+     ],
+     [
+      0.111,
+      0.0808
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h1_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.08524,
+     0.06201259167026728,
+     0.013,
+     0.055
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h1_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.08824,
+     0.05401259167026728,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h1_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0852,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h1r0b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1131,
+     0.386,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r0c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1437,
+     0.386,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r1a",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.0804,
+     0.314,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1111,
+     0.314,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r1c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1417,
+     0.314,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r2a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0785,
+     0.246,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r2b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1092,
+     0.246,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r2c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1398,
+     0.246,
+     0.0105,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r3a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.0774,
+     0.187,
+     0.0089,
+     0.027
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r3b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.108,
+     0.187,
+     0.0089,
+     0.027
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h1r3c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1387,
+     0.187,
+     0.0089,
+     0.027
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h2",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.166,
+      0.482
+     ],
+     [
+      0.177,
+      0.27
+     ],
+     [
+      0.245,
+      0.27
+     ],
+     [
+      0.234,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 34
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.03,
+     "kind": "grain"
+    },
+    "cast": "none",
+    "ramp": "plRose",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h2_roof",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.172,
+      0.273
+     ],
+     [
+      0.25,
+      0.273
+     ],
+     [
+      0.246,
+      0.1822
+     ],
+     [
+      0.179,
+      0.1822
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "pitch": 50
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.018,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h2_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.22596,
+     0.15320373272104193,
+     0.014,
+     0.040986823504790666
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h2_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.22946,
+     0.14520373272104192,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h2_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1786,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h2r0b",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.2049,
+     0.3986,
+     0.0305,
+     0.0234
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "h2r1a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.1826,
+     0.324,
+     0.0145,
+     0.026
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h2r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2166,
+     0.324,
+     0.0145,
+     0.026
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.234,
+      0.482
+     ],
+     [
+      0.228,
+      0.19
+     ],
+     [
+      0.272,
+      0.0979
+     ],
+     [
+      0.316,
+      0.19
+     ],
+     [
+      0.322,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -28
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "none",
+    "ramp": "plGrey",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h3_roofL",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.222,
+      0.194
+     ],
+     [
+      0.272,
+      0.0919
+     ],
+     [
+      0.272,
+      0.1059
+     ],
+     [
+      0.232,
+      0.1996
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h3_roofR",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.272,
+      0.0919
+     ],
+     [
+      0.322,
+      0.194
+     ],
+     [
+      0.312,
+      0.1996
+     ],
+     [
+      0.272,
+      0.1059
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h3_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.24735999999999997,
+     0.08933638087497091,
+     0.013,
+     0.055
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h3_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.25035999999999997,
+     0.08133638087497091,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h3_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2451,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h3r0b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2713,
+     0.389,
+     0.011,
+     0.033
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r0c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3006,
+     0.389,
+     0.011,
+     0.033
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r1a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2405,
+     0.317,
+     0.011,
+     0.033
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2698,
+     0.317,
+     0.011,
+     0.033
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r1c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2991,
+     0.317,
+     0.011,
+     0.033
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r2a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2399,
+     0.2573,
+     0.0093,
+     0.0248
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r2b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2692,
+     0.2573,
+     0.0093,
+     0.0248
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h3r2c",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.2985,
+     0.2573,
+     0.0093,
+     0.0248
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h4",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.322,
+      0.482
+     ],
+     [
+      0.331,
+      0.25
+     ],
+     [
+      0.405,
+      0.25
+     ],
+     [
+      0.396,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 24
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.026,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "plOchre",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h4_roof",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.326,
+      0.253
+     ],
+     [
+      0.41,
+      0.253
+     ],
+     [
+      0.406,
+      0.1792
+     ],
+     [
+      0.333,
+      0.1792
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "pitch": 50
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.018,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h4_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.38427999999999995,
+     0.15010831848997624,
+     0.014,
+     0.04106212682556361
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h4_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.38777999999999996,
+     0.14210831848997624,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h4_dormer",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.35319999999999996,
+     0.19687783398665487,
+     0.03,
+     0.043914323904365296
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 8
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.012,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "none",
+    "ramp": "plGrey",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h4_dwin",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.36219999999999997,
+     0.20608567609563472,
+     0.012,
+     0.028
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h4_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3347,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h4r0b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3731,
+     0.394,
+     0.0135,
+     0.028
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h4r1a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3389,
+     0.322,
+     0.0135,
+     0.028
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h4r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3759,
+     0.322,
+     0.0135,
+     0.028
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h4r2a",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.3425,
+     0.261,
+     0.0115,
+     0.021
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "h4r2b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3795,
+     0.261,
+     0.0115,
+     0.021
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.396,
+      0.482
+     ],
+     [
+      0.385,
+      0.14
+     ],
+     [
+      0.469,
+      0.14
+     ],
+     [
+      0.48,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -32
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.03,
+     "kind": "grain"
+    },
+    "cast": "none",
+    "ramp": "plGrey",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h5_roof",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.38,
+      0.143
+     ],
+     [
+      0.474,
+      0.143
+     ],
+     [
+      0.47,
+      0.0779
+     ],
+     [
+      0.387,
+      0.0779
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "pitch": 50
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.018,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h5_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.39759999999999995,
+     0.030257738891988992,
+     0.014,
+     0.05967874002177269
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h5_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.40109999999999996,
+     0.022257738891988992,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h5_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4058,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h5r0b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.445,
+     0.3878,
+     0.0242,
+     0.0342
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5r1a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.407,
+     0.312,
+     0.0115,
+     0.038
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.449,
+     0.312,
+     0.0115,
+     0.038
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5r2a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4048,
+     0.244,
+     0.0115,
+     0.038
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5r2b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4468,
+     0.244,
+     0.0115,
+     0.038
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5r3a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4035,
+     0.1855,
+     0.0098,
+     0.0285
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h5r3b",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.4455,
+     0.1855,
+     0.0098,
+     0.0285
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "h6",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.48,
+      0.482
+     ],
+     [
+      0.488,
+      0.24
+     ],
+     [
+      0.523,
+      0.1455
+     ],
+     [
+      0.558,
+      0.24
+     ],
+     [
+      0.55,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 28
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.028,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "plRose",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h6_roofL",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.482,
+      0.244
+     ],
+     [
+      0.523,
+      0.1395
+     ],
+     [
+      0.523,
+      0.1535
+     ],
+     [
+      0.492,
+      0.2496
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h6_roofR",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.523,
+      0.1395
+     ],
+     [
+      0.564,
+      0.244
+     ],
+     [
+      0.554,
+      0.2496
+     ],
+     [
+      0.523,
+      0.1535
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h6_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.537,
+     0.1380491446526721,
+     0.013,
+     0.055
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h6_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.54,
+     0.1300491446526721,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h6_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4918,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h6r0b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5282,
+     0.391,
+     0.0125,
+     0.031
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h6r1a",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.4956,
+     0.319,
+     0.0125,
+     0.031
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "h6r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5306,
+     0.319,
+     0.0125,
+     0.031
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h6r2a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4988,
+     0.2588,
+     0.0106,
+     0.0233
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h6r2b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5338,
+     0.2588,
+     0.0106,
+     0.0233
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h7",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.55,
+      0.482
+     ],
+     [
+      0.543,
+      0.2
+     ],
+     [
+      0.586,
+      0.1144
+     ],
+     [
+      0.629,
+      0.2
+     ],
+     [
+      0.636,
+      0.482
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -22
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "none",
+    "ramp": "plOchre",
+    "body": 2
+   },
+   "group": "house"
+  },
+  {
+   "id": "h7_roofL",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.537,
+      0.204
+     ],
+     [
+      0.586,
+      0.1084
+     ],
+     [
+      0.586,
+      0.1224
+     ],
+     [
+      0.547,
+      0.2096
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h7_roofR",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.586,
+      0.1084
+     ],
+     [
+      0.635,
+      0.204
+     ],
+     [
+      0.625,
+      0.2096
+     ],
+     [
+      0.586,
+      0.1224
+     ]
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -30,
+    "pitch": 30
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.016,
+     "kind": "scales"
+    },
+    "cast": "none",
+    "ramp": "slate",
+    "body": 2
+   },
+   "group": "roof"
+  },
+  {
+   "id": "h7_chim",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5619200000000001,
+     0.10290624134591782,
+     0.013,
+     0.055
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.014,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h7_pot",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5649200000000001,
+     0.09490624134591782,
+     0.007,
+     0.01
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "chimney"
+  },
+  {
+   "id": "h7_door",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5606,
+     0.432,
+     0.016,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "none",
+    "ramp": "wood",
+    "body": 1
+   },
+   "group": "door"
+  },
+  {
+   "id": "h7r0b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.607,
+     0.388,
+     0.012,
+     0.034
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h7r1a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5622,
+     0.316,
+     0.012,
+     0.034
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h7r1b",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.6052,
+     0.316,
+     0.012,
+     0.034
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h7r2a",
+   "plane": "mid",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.5614,
+     0.2565,
+     0.0102,
+     0.0255
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   },
+   "group": "window"
+  },
+  {
+   "id": "h7r2b",
+   "plane": "mid",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.6044,
+     0.2565,
+     0.0102,
+     0.0255
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 100,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 2
+   },
+   "group": "window"
+  },
+  {
+   "id": "quay_top",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.48,
+     0.672,
+     0.042
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "pitch": 68
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.02,
+     "kind": "tiles"
+    },
+    "cast": "none",
+    "ramp": "cobble",
+    "body": 2,
+    "light": {
+     "gloss": 0.6,
+     "receive": 0.9
+    }
+   }
+  },
+  {
+   "id": "quay_wall",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.52,
+     0.672,
+     0.082
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.03,
+     "kind": "courses",
+     "jitter": 0.4,
+     "tall": 0.3
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 3,
+    "wear": 0.3,
+    "vary": 0.5,
+    "light": {
+     "gloss": 0.45,
+     "receive": 0.9
+    }
+   }
+  },
+  {
+   "id": "quay_end",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.672,
+     0.482,
+     0.012,
+     0.122
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -60
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.04,
+     "kind": "courses"
+    },
+    "cast": "none",
+    "ramp": "stone",
+    "body": 1
+   }
+  },
+  {
+   "id": "lamp_post",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4655,
+     0.3,
+     0.005,
+     0.182
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "iron",
+    "body": 2
+   }
+  },
+  {
+   "id": "lamp_base",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.4615,
+     0.462,
+     0.013,
+     0.02
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "iron",
+    "body": 2
+   }
+  },
+  {
+   "id": "lamp_arm",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.462,
+     0.3,
+     0.012,
+     0.006
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "iron",
+    "body": 2
+   }
+  },
+  {
+   "id": "lantern",
+   "plane": "play",
+   "role": "light",
+   "shape": {
+    "box": [
+     0.4605,
+     0.265,
+     0.015,
+     0.034
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "emis": 110,
+    "cast": "none",
+    "ramp": "warm",
+    "body": 3
+   }
+  },
+  {
+   "id": "lantern_cap",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.456,
+      0.267
+     ],
+     [
+      0.468,
+      0.25
+     ],
+     [
+      0.48,
+      0.267
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cone"
+   },
+   "material": {
+    "cast": "none",
+    "ramp": "iron",
+    "body": 2
+   }
+  },
+  {
+   "id": "bollard1",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.112,
+     0.468,
+     0.013,
+     0.022
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "iron",
+    "body": 2
+   },
+   "group": "bollard"
+  },
+  {
+   "id": "bollard2",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.352,
+     0.47,
+     0.012,
+     0.02
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "iron",
+    "body": 2
+   },
+   "group": "bollard"
+  },
+  {
+   "id": "barrel",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.205,
+     0.452,
+     0.017,
+     0.032
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.006,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "form",
+    "ramp": "wood",
+    "body": 2
+   }
+  },
+  {
+   "id": "crate",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.565,
+     0.448,
+     0.032,
+     0.036
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 20
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.009,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "form",
+    "ramp": "wood",
+    "body": 2
+   }
+  },
+  {
+   "id": "pots",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.6,
+     0.458,
+     0.042,
+     0.026
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinderX"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "weave"
+    },
+    "cast": "form",
+    "ramp": "teal",
+    "body": 1
+   }
+  },
+  {
+   "id": "boatA",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.052,
+      0.548
+     ],
+     [
+      0.08,
+      0.566
+     ],
+     [
+      0.228,
+      0.566
+     ],
+     [
+      0.248,
+      0.556
+     ],
+     [
+      0.238,
+      0.6
+     ],
+     [
+      0.214,
+      0.634
+     ],
+     [
+      0.096,
+      0.634
+     ],
+     [
+      0.07,
+      0.598
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinderX"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.012,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "form",
+    "ramp": "red",
+    "body": 2
+   },
+   "group": "hull"
+  },
+  {
+   "id": "boatA_rail",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.052,
+      0.546
+     ],
+     [
+      0.08,
+      0.563
+     ],
+     [
+      0.228,
+      0.563
+     ],
+     [
+      0.25,
+      0.553
+     ],
+     [
+      0.248,
+      0.561
+     ],
+     [
+      0.228,
+      0.57
+     ],
+     [
+      0.08,
+      0.57
+     ],
+     [
+      0.054,
+      0.554
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinderX"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "wood",
+    "body": 3
+   }
+  },
+  {
+   "id": "boatA_boot",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.084,
+      0.618
+     ],
+     [
+      0.222,
+      0.618
+     ],
+     [
+      0.214,
+      0.634
+     ],
+     [
+      0.096,
+      0.634
+     ]
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "red",
+    "body": 0
+   }
+  },
+  {
+   "id": "boatA_house",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.168,
+     0.516,
+     0.042,
+     0.05
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": -10
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.008,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "form",
+    "ramp": "white",
+    "body": 2
+   }
+  },
+  {
+   "id": "boatA_win",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.176,
+     0.526,
+     0.012,
+     0.014
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "glass",
+    "body": 1,
+    "light": {
+     "gloss": 0.4,
+     "receive": 0.9
+    }
+   }
+  },
+  {
+   "id": "boatA_mast",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.112,
+     0.36,
+     0.0045,
+     0.206
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "wood",
+    "body": 3
+   }
+  },
+  {
+   "id": "boatB",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.296,
+      0.592
+     ],
+     [
+      0.44,
+      0.588
+     ],
+     [
+      0.432,
+      0.612
+     ],
+     [
+      0.414,
+      0.626
+     ],
+     [
+      0.318,
+      0.626
+     ],
+     [
+      0.302,
+      0.612
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinderX"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.009,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "form",
+    "ramp": "teal",
+    "body": 2
+   },
+   "group": "hull"
+  },
+  {
+   "id": "boatB_rail",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.296,
+      0.59
+     ],
+     [
+      0.44,
+      0.586
+     ],
+     [
+      0.44,
+      0.593
+     ],
+     [
+      0.298,
+      0.597
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinderX"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "wood",
+    "body": 3
+   }
+  },
+  {
+   "id": "boatC",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.704,
+      0.558
+     ],
+     [
+      0.81,
+      0.56
+     ],
+     [
+      0.82,
+      0.551
+     ],
+     [
+      0.812,
+      0.572
+     ],
+     [
+      0.799,
+      0.584
+     ],
+     [
+      0.718,
+      0.584
+     ],
+     [
+      0.708,
+      0.572
+     ]
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinderX"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.009,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "form",
+    "ramp": "white",
+    "body": 1
+   },
+   "group": "hull"
+  },
+  {
+   "id": "boatC_rail",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.704,
+      0.556
+     ],
+     [
+      0.81,
+      0.558
+     ],
+     [
+      0.82,
+      0.549
+     ],
+     [
+      0.82,
+      0.555
+     ],
+     [
+      0.81,
+      0.564
+     ],
+     [
+      0.706,
+      0.562
+     ]
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "red",
+    "body": 2
+   }
+  },
+  {
+   "id": "boatC_house",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.768,
+     0.528,
+     0.026,
+     0.031
+    ]
+   },
+   "form": {
+    "kind": "plane",
+    "yaw": 12
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.007,
+     "kind": "boards",
+     "along": "u"
+    },
+    "cast": "form",
+    "ramp": "red",
+    "body": 2
+   }
+  },
+  {
+   "id": "boatC_mast",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.735,
+     0.44,
+     0.004,
+     0.12
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "cast": "form",
+    "ramp": "wood",
+    "body": 3
+   }
+  },
+  {
+   "id": "pileL",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0,
+      0.4
+     ],
+     [
+      0.03,
+      0.392
+     ],
+     [
+      0.05,
+      0.404
+     ],
+     [
+      0.05,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "edge": {
+     "kind": "chip",
+     "amp": 0.006,
+     "cell": 0.03
+    }
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.01,
+     "kind": "streaks"
+    },
+    "cast": "form",
+    "ramp": "fore",
+    "body": 2
+   },
+   "group": "pile"
+  },
+  {
+   "id": "pileL2",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.054,
+      0.612
+     ],
+     [
+      0.068,
+      0.6
+     ],
+     [
+      0.082,
+      0.608
+     ],
+     [
+      0.082,
+      1
+     ],
+     [
+      0.054,
+      1
+     ]
+    ],
+    "edge": {
+     "kind": "chip",
+     "amp": 0.005,
+     "cell": 0.03
+    }
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.01,
+     "kind": "streaks"
+    },
+    "cast": "form",
+    "ramp": "fore",
+    "body": 2
+   },
+   "group": "pile"
+  },
+  {
+   "id": "pileR",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0.936,
+      0.47
+     ],
+     [
+      0.968,
+      0.46
+     ],
+     [
+      1,
+      0.466
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0.936,
+      1
+     ]
+    ],
+    "edge": {
+     "kind": "chip",
+     "amp": 0.006,
+     "cell": 0.03
+    }
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.01,
+     "kind": "streaks"
+    },
+    "cast": "form",
+    "ramp": "fore",
+    "body": 2
+   },
+   "group": "pile"
+  },
+  {
+   "id": "planks",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "outline": [
+     [
+      0,
+      0.962
+     ],
+     [
+      0.14,
+      0.962
+     ],
+     [
+      0.14,
+      0.954
+     ],
+     [
+      0.33,
+      0.954
+     ],
+     [
+      0.33,
+      0.966
+     ],
+     [
+      0.56,
+      0.966
+     ],
+     [
+      0.56,
+      0.958
+     ],
+     [
+      0.79,
+      0.958
+     ],
+     [
+      0.79,
+      0.964
+     ],
+     [
+      1,
+      0.964
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "pattern": {
+     "cell": 0.02,
+     "kind": "boards",
+     "along": "v"
+    },
+    "cast": "form",
+    "ramp": "fore",
+    "body": 2
+   }
+  }
+ ],
+ "light": {
+  "key": {
+   "azimuth": 125,
+   "elevation": 40,
+   "behind": false,
+   "color": 9081552,
+   "intensity": 0.95
+  },
+  "fill": {
+   "near": 0.28,
+   "far": 0.33
+  },
+  "haze": {
+   "color": 3421790,
+   "from": 0.15,
+   "to": 0.55
+  },
+  "lamps": [
+   {
+    "plane": "play",
+    "color": 16756832,
+    "radius": 0.3,
+    "x": 0.468,
+    "y": 0.282
+   },
+   {
+    "plane": "far",
+    "color": 14214399,
+    "radius": 0.1,
+    "x": 0.865,
+    "y": 0.241
+   },
+   {
+    "plane": "mid",
+    "color": 16756832,
+    "radius": 0.22,
+    "x": 0.468,
+    "y": 0.33
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.0557,
+    "y": 0.407
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.0856,
+    "y": 0.332
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.2201,
+    "y": 0.4103
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.3483,
+    "y": 0.2715
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.4504,
+    "y": 0.1997
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.5019,
+    "y": 0.3345
+   },
+   {
+    "plane": "mid",
+    "color": 16754768,
+    "radius": 0.08,
+    "x": 0.6095,
+    "y": 0.2693
+   }
+  ],
+  "mirrors": []
+ },
+ "motion": [],
+ "regions": [
+  {
+   "name": "lighthouse",
+   "box": [
+    0.848,
+    0.262,
+    0.034,
+    0.262
+   ],
+   "shape": "lh_tower"
+  },
+  {
+   "name": "house rose",
+   "box": [
+    0.166,
+    0.27,
+    0.079,
+    0.212
+   ],
+   "shape": "h2"
+  },
+  {
+   "name": "house boards",
+   "box": [
+    0.228,
+    0.0979,
+    0.094,
+    0.3841
+   ],
+   "shape": "h3"
+  },
+  {
+   "name": "quay top",
+   "box": [
+    0,
+    0.48,
+    0.672,
+    0.042
+   ],
+   "shape": "quay_top"
+  },
+  {
+   "name": "quay wall",
+   "box": [
+    0,
+    0.52,
+    0.672,
+    0.082
+   ],
+   "shape": "quay_wall"
+  },
+  {
+   "name": "boat A",
+   "box": [
+    0.052,
+    0.548,
+    0.196,
+    0.086
+   ],
+   "shape": "boatA"
+  },
+  {
+   "name": "pile",
+   "box": [
+    0,
+    0.392,
+    0.05,
+    0.608
+   ],
+   "shape": "pileL"
+  }
+ ]
+}

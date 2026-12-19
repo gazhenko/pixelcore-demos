@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pixelcore demos</title>
+<link rel="icon" href="assets/icon.svg">
+<meta name="description" content="A playable game and three seamless loops made with pixelcore, a zero-dependency WebGL2 engine for lit pixel art.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pixelcore.gazhenko.dev/">
+<meta property="og:title" content="pixelcore demos">
+<meta property="og:description" content="A playable game and three seamless loops: light computed each frame, no sprite sheets.">
+<meta property="og:image" content="https://pixelcore.gazhenko.dev/demos/lamplighter/release/lamplighter@2x.png">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="540">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --bg: #0a0b0f;
+    --panel: #111319;
+    --line: #23262f;
+    --text: #ebe7df;
+    --muted: #9c988f;
+    --faint: #6d6a63;
+    --amber: #f2b45c;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); color: var(--text); }
+  body { margin: 0; font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: inherit; }
+  code, .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.92em; }
+
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 64px 28px 88px; }
+
+  header { margin-bottom: 48px; }
+  .eyebrow { color: var(--amber); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 14px; }
+  h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 16px; font-weight: 650; }
+  .lede { max-width: 66ch; color: var(--muted); margin: 0; font-size: 18px; }
+  .lede a { color: var(--text); text-underline-offset: 3px; }
+
+  .card { display: flex; flex-direction: column; gap: 16px; }
+  .media {
+    position: relative; overflow: hidden; border-radius: var(--radius);
+    background: #000; border: 1px solid var(--line);
+  }
+  .media video, .media .cover {
+    position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block;
+  }
+  /* The live page is laid out at an exact whole multiple of its frame (so the engine fills it with no letterbox),
+     then scaled down to the card, the same way the ×4 recordings are shown. */
+  .media iframe { position: absolute; left: 0; top: 0; border: 0; display: block; transform-origin: 0 0; background: #000; }
+  .media video { object-fit: contain; background: #000; }
+  .media .cover {
+    object-fit: contain; image-rendering: pixelated; background: #000;
+    transition: opacity 0.35s ease; z-index: 2;
+  }
+  .media .cover.gone { opacity: 0; pointer-events: none; }
+  .badge {
+    position: absolute; z-index: 3; left: 10px; top: 10px;
+    font: 12px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.02em;
+    padding: 6px 8px; border-radius: 6px; color: var(--text);
+    background: rgba(10, 11, 15, 0.72); border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(4px); pointer-events: none;
+  }
+  .badge .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; background: var(--faint); vertical-align: 0; }
+  .media.is-live .badge .dot { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+
+  .caption h2 { font-size: 22px; letter-spacing: -0.01em; margin: 0 0 2px; font-weight: 620; }
+  .meta { color: var(--faint); font-size: 13px; margin: 0 0 10px; }
+  .caption p { color: var(--muted); margin: 0 0 12px; max-width: 70ch; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding: 0; list-style: none; }
+  .chips li { font-size: 12.5px; color: var(--text); border: 1px solid var(--line); background: var(--panel); padding: 3px 9px; border-radius: 999px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    appearance: none; cursor: pointer; text-decoration: none;
+    font: 500 14px/1 ui-sans-serif, system-ui, -apple-system, sans-serif;
+    color: var(--text); background: var(--panel); border: 1px solid var(--line);
+    padding: 9px 13px; border-radius: 8px;
+  }
+  .btn:hover { border-color: #3a3e49; }
+  .btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  .btn.primary { background: var(--amber); border-color: var(--amber); color: #1a1206; }
+  .btn.primary:hover { filter: brightness(1.06); }
+  .link { color: var(--muted); font-size: 14px; text-underline-offset: 3px; margin-left: 4px; }
+
+  .feature { margin-bottom: 64px; }
+  .feature .media { aspect-ratio: 16 / 9; }
+  .feature .caption { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 40px; align-items: start; }
+  .keys { color: var(--muted); font-size: 14px; margin: 0; text-align: right; line-height: 1.9; }
+  kbd {
+    font: 12px/1 ui-monospace, Menlo, Consolas, monospace; color: var(--text);
+    border: 1px solid var(--line); border-bottom-width: 2px; background: var(--panel);
+    padding: 3px 6px; border-radius: 5px;
+  }
+
+  .grid { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 16fr); gap: 56px 32px; align-items: start; }
+  .grid .tall { grid-row: span 2; }
+  .tall .media { aspect-ratio: 270 / 480; }
+  .r16x9 .media { aspect-ratio: 480 / 270; }
+  .r7x3 .media { aspect-ratio: 560 / 240; }
+
+  footer { margin-top: 80px; padding-top: 36px; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; color: var(--muted); }
+  footer h3 { color: var(--text); font-size: 16px; margin: 0 0 8px; font-weight: 600; }
+  footer p { margin: 0 0 10px; }
+  footer ul { margin: 0; padding-left: 18px; }
+  footer li { margin: 0 0 4px; }
+
+  @media (max-width: 860px) {
+    .wrap { padding-top: 40px; }
+    .grid { grid-template-columns: 1fr; }
+    .grid .tall { grid-row: auto; }
+    .tall .media { max-width: 420px; }
+    .feature .caption { grid-template-columns: 1fr; }
+    .keys { text-align: left; }
+    footer { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .media .cover { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">pixelcore · demos</p>
+    <h1>Light, computed.<br>Pixels, placed.</h1>
+    <p class="lede">
+      A game and three seamless loops built on <a href="https://github.com/xikhar/pixelcore">pixelcore</a>, a
+      zero-dependency WebGL2 engine for lit pixel art. Nothing here is a sprite sheet or a pre-drawn bitmap.
+      Every surface is a shape, a form and a material, and the lamps, shadows, reflections and haze are computed each
+      frame, then snapped to a palette. The videos are recordings. Press <em>Run live</em> to start the real engine in
+      your browser.
+    </p>
+  </header>
+
+  <!-- The Lamplighter: the playable one -->
+  <section class="card feature" data-title="The Lamplighter" data-w="480" data-h="270">
+    <div class="media">
+      <video src="demos/lamplighter/release/lamplighter.mp4" poster="demos/lamplighter/release/lamplighter@2x.png"
+             autoplay muted loop playsinline preload="metadata" aria-label="The Lamplighter, recorded attract-mode run"></video>
+      <span class="badge"><span class="dot"></span><span class="badge-text">recording</span></span>
+    </div>
+    <div class="caption">
+      <div>
+        <h2>The Lamplighter</h2>
+        <p class="meta mono">game · 480×270 · 5 screens · 7 lamps</p>
+        <p>
+          A hooded lamplighter carries a real, moving flame through the flooded undercroft of an old city. Every lamp
+          you touch becomes a point light for the rest of the run, so the stone and the black water warm up behind you
+          as you go. Light all seven and the great door opens.
+        </p>
+        <ul class="chips">
+          <li>lamps switched on at runtime</li><li>a moving player light</li><li>reflecting water</li>
+          <li>parallax planes in haze</li><li>autopilot attract mode</li>
+        </ul>
+        <div class="actions">
+          <button class="btn primary" data-live="demos/lamplighter/release/lamplighter.html" data-focus="1">Play here</button>
+          <button class="btn" data-live="demos/lamplighter/release/lamplighter.html?demo=1">Watch it play itself</button>
+          <a class="btn" href="demos/lamplighter/release/lamplighter.html" target="_blank" rel="noopener">Full window ↗</a>
+          <a class="link" href="notes.html?demo=lamplighter">Notes</a>
+        </div>
+      </div>
+      <p class="keys">
+        <kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd> move<br>
+        <kbd>Space</kbd> / <kbd>W</kbd> / <kbd>↑</kbd> jump<br>
+        <kbd>R</kbd> restart
+      </p>
+    </div>
+  </section>
+
+  <div class="grid">
+    <!-- Kelp Cathedral: portrait, spans two rows -->
+    <section class="card tall" data-title="Kelp Cathedral" data-w="270" data-h="480">
+      <div class="media">
+        <video src="demos/kelp-forest/release/kelp-forest.mp4" poster="demos/kelp-forest/release/kelp-forest@2x.png"
+               autoplay muted loop playsinline preload="metadata" aria-label="Kelp Cathedral, 8 second loop"></video>
+        <span class="badge"><span class="dot"></span><span class="badge-text">recording</span></span>
+      </div>
+      <div class="caption">
+        <h2>Kelp Cathedral</h2>
+        <p class="meta mono">loop · 270×480 · 8 s, byte-exact seam</p>
+        <p>
+          Sun shafts slant down from a rippling surface, and the giant kelp glows amber wherever a shaft passes
+          through a blade. One swell sways every column, the far planes a beat behind, and a school of forty fish
+          turns twice per loop. The caustic net on the rocks comes from the same three waves as the surface.
+        </p>
+        <ul class="chips">
+          <li>light through a material</li><li>shafts in haze</li><li>caustics</li><li>six depth planes</li>
+        </ul>
+        <div class="actions">
+          <button class="btn primary" data-live="demos/kelp-forest/release/kelp-forest.html">Run live</button>
+          <a class="btn" href="demos/kelp-forest/release/kelp-forest.html" target="_blank" rel="noopener">Full window ↗</a>
+          <a class="link" href="notes.html?demo=kelp-forest">Notes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Harbour in the Rain -->
+    <section class="card r16x9" data-title="Harbour in the Rain" data-w="480" data-h="270">
+      <div class="media">
+        <video src="demos/harbour-rain/release/harbour-rain.mp4" poster="demos/harbour-rain/release/harbour-rain@2x.png"
+               autoplay muted loop playsinline preload="metadata" aria-label="Harbour in the Rain, 8 second loop"></video>
+        <span class="badge"><span class="dot"></span><span class="badge-text">recording</span></span>
+      </div>
+      <div class="caption">
+        <h2>Harbour in the Rain</h2>
+        <p class="meta mono">loop · 480×270 · 8 s, byte-exact seam</p>
+        <p>
+          A lantern lights the wet cobbles and throws real shadows. Lit windows and the lighthouse hang broken
+          streaks in water that moves under a single swell, and the lighthouse sweeps two beams through the haze once
+          per loop. A window goes out, another is lit with a match, and a gull on a piling stretches its wings once.
+        </p>
+        <ul class="chips">
+          <li>reflections</li><li>emitters that light things</li><li>a sweeping beam</li><li>rain with splashes</li>
+        </ul>
+        <div class="actions">
+          <button class="btn primary" data-live="demos/harbour-rain/release/harbour-rain.html">Run live</button>
+          <a class="btn" href="demos/harbour-rain/release/harbour-rain.html" target="_blank" rel="noopener">Full window ↗</a>
+          <a class="link" href="notes.html?demo=harbour-rain">Notes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Windmill at Golden Hour -->
+    <section class="card r7x3" data-title="Windmill at Golden Hour" data-w="560" data-h="240">
+      <div class="media">
+        <video src="demos/windmill-meadow/release/windmill-meadow.mp4" poster="demos/windmill-meadow/release/windmill-meadow@2x.png"
+               autoplay muted loop playsinline preload="metadata" aria-label="Windmill at Golden Hour, 8 second loop"></video>
+        <span class="badge"><span class="dot"></span><span class="badge-text">recording</span></span>
+      </div>
+      <div class="caption">
+        <h2>Windmill at Golden Hour</h2>
+        <p class="meta mono">loop · 560×240 · 8 s, byte-exact seam</p>
+        <p>
+          A low sun behind the hill rakes long shadows across the meadow, and three hill planes fade into golden haze.
+          A single wind turns the sails in forty held steps and rolls gusts across the grass. It also stirs the tree,
+          the washing on the line and the chimney smoke.
+        </p>
+        <ul class="chips">
+          <li>a low key with cast shadows</li><li>haze by plane</li><li>one shared wind</li><li>an exact turning part</li>
+        </ul>
+        <div class="actions">
+          <button class="btn primary" data-live="demos/windmill-meadow/release/windmill-meadow.html">Run live</button>
+          <a class="btn" href="demos/windmill-meadow/release/windmill-meadow.html" target="_blank" rel="noopener">Full window ↗</a>
+          <a class="link" href="notes.html?demo=windmill-meadow">Notes</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div>
+      <h3>How these were made</h3>
+      <p>
+        A Claude agent built each demo with the pixelcore skill from a one-paragraph brief, in under 80 minutes. It
+        wrote a frame spec before any code (<code>DECISIONS.md</code>) and blocked the scene out lit. Then it ran timed
+        look rounds that measure light, shapes and motion, and captured once at the end. Every loop closes byte for byte:
+        the frame at t = 8 s is identical to t = 0.
+      </p>
+      <p>Each demo's <code>NOTES.md</code> lists what falls short, along with what was not verified.</p>
+    </div>
+    <div>
+      <h3>Running them</h3>
+      <ul>
+        <li>Each <code>release/*.html</code> is a single self-contained file of about 2.7 MB. It needs no network, only a browser with WebGL2.</li>
+        <li>Opened on their own, pages draw at the largest whole-number scale that fits the window, so every pixel stays square. On this page, recordings and live views are scaled to fit their cards; use <em>Full window</em> for exact pixels.</li>
+        <li>Only one demo runs live on this page at a time, to keep the GPU free.</li>
+        <li>Engine and method: <a href="https://github.com/xikhar/pixelcore">xikhar/pixelcore</a>, MIT.</li>
+      </ul>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // One live engine at a time: a card's video is swapped for an iframe of its single-file build, with the poster
+  // held over it until the page reports its first settled frame (window.__px.ready) or a timeout passes.
+  let live = null;
+
+  // Size the iframe to the smallest whole multiple n of the frame that covers the card in device px, then scale
+  // it down to the card. The engine draws at the largest whole scale that fits its window, so it draws at n.
+  function fit(media, iframe, w, h) {
+    const box = media.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    const n = Math.max(1, Math.ceil((box.width * dpr) / w - 0.01));
+    const cssW = Math.ceil((w * n) / dpr), cssH = Math.ceil((h * n) / dpr);
+    iframe.style.width = cssW + 'px';
+    iframe.style.height = cssH + 'px';
+    iframe.style.transform = `scale(${box.width / cssW})`;
+  }
+
+  function stopLive() {
+    if (!live) return;
+    live.resize.disconnect();
+    clearInterval(live.poll);
+    live.iframe.remove();
+    live.cover.remove();
+    live.video.hidden = false;
+    live.video.play().catch(() => {});
+    live.media.classList.remove('is-live');
+    live.badge.textContent = 'recording';
+    live.button.textContent = live.label;
+    live = null;
+  }
+
+  function startLive(button) {
+    const card = button.closest('.card');
+    const media = card.querySelector('.media');
+    const video = media.querySelector('video');
+    const badge = media.querySelector('.badge-text');
+    const label = button.textContent;
+
+    const cover = document.createElement('img');
+    cover.className = 'cover';
+    cover.alt = '';
+    cover.src = video.poster;
+
+    const iframe = document.createElement('iframe');
+    iframe.title = card.dataset.title + ' (live engine)';
+    iframe.allow = 'autoplay; fullscreen';
+    iframe.src = button.dataset.live;
+
+    const w = Number(card.dataset.w), h = Number(card.dataset.h);
+    fit(media, iframe, w, h);
+    const resize = new ResizeObserver(() => fit(media, iframe, w, h));
+    resize.observe(media);
+
+    video.pause();
+    video.hidden = true;
+    media.append(iframe, cover);
+    media.classList.add('is-live');
+    badge.textContent = 'starting the engine…';
+    button.textContent = 'Back to the recording';
+
+    const reveal = () => {
+      if (!live || live.iframe !== iframe) return;
+      clearInterval(live.poll);
+      cover.classList.add('gone');
+      badge.textContent = 'live · WebGL2';
+      if (button.dataset.focus) iframe.focus();
+    };
+    const started = performance.now();
+    const poll = setInterval(() => {
+      let ready = false;
+      try { ready = !!(iframe.contentWindow.__px && iframe.contentWindow.__px.ready); }
+      catch { ready = performance.now() - started > 7000; } // file:// pages are opaque: fall back to time
+      if (ready || performance.now() - started > 15000) reveal();
+    }, 150);
+
+    live = { media, video, iframe, cover, badge, button, label, poll, resize };
+  }
+
+  document.querySelectorAll('[data-live]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const same = live && live.button === button;
+      stopLive();
+      if (!same) startLive(button);
+    });
+  });
+
+  // Clicking the live game gives it keyboard focus (the iframe takes it on click by itself); Escape leaves it.
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') stopLive(); });
+</script>
+</body>
+</html>

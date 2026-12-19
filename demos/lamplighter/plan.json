@@ -1,0 +1,2877 @@
+{
+ "version": 1,
+ "size": [
+  480,
+  270
+ ],
+ "scene": [
+  2400,
+  270
+ ],
+ "start": [
+  0.03333,
+  0.77037
+ ],
+ "seed": 1,
+ "tones": "local",
+ "source": {
+  "kind": "brief"
+ },
+ "palette": {
+  "colors": [
+   264723,
+   923169,
+   1712944,
+   2634045,
+   3620683,
+   726046,
+   1778994,
+   2897990,
+   4213593,
+   5595245,
+   989218,
+   2173752,
+   3424334,
+   4871779,
+   6384762,
+   1318183,
+   2634559,
+   4082264,
+   5727088,
+   7437449,
+   131846,
+   395535,
+   922136,
+   1514273,
+   2171946,
+   131846,
+   329741,
+   790550,
+   1382430,
+   1909031,
+   66311,
+   330000,
+   725273,
+   1317410,
+   1909546,
+   1712940,
+   3226438,
+   4871778,
+   6713982,
+   8687514,
+   1581355,
+   3029061,
+   4608608,
+   6385018,
+   8227222,
+   1575941,
+   2628114,
+   3811872,
+   4930353,
+   6049092,
+   2819588,
+   4331539,
+   5909028,
+   7290937,
+   8672848
+  ],
+  "ramps": {
+   "r1": [
+    264723,
+    923169,
+    1712944,
+    2634045,
+    3620683
+   ],
+   "r2": [
+    726046,
+    1778994,
+    2897990,
+    4213593,
+    5595245
+   ],
+   "r3": [
+    989218,
+    2173752,
+    3424334,
+    4871779,
+    6384762
+   ],
+   "r4": [
+    1318183,
+    2634559,
+    4082264,
+    5727088,
+    7437449
+   ],
+   "r5": [
+    131846,
+    395535,
+    922136,
+    1514273,
+    2171946
+   ],
+   "r6": [
+    131846,
+    329741,
+    790550,
+    1382430,
+    1909031
+   ],
+   "r7": [
+    66311,
+    330000,
+    725273,
+    1317410,
+    1909546
+   ],
+   "r8": [
+    1712940,
+    3226438,
+    4871778,
+    6713982,
+    8687514
+   ],
+   "r9": [
+    1581355,
+    3029061,
+    4608608,
+    6385018,
+    8227222
+   ],
+   "r10": [
+    1575941,
+    2628114,
+    3811872,
+    4930353,
+    6049092
+   ],
+   "r11": [
+    2819588,
+    4331539,
+    5909028,
+    7290937,
+    8672848
+   ]
+  }
+ },
+ "planes": [
+  {
+   "name": "fore",
+   "depth": -1,
+   "value": [
+    9,
+    26
+   ]
+  },
+  {
+   "name": "play",
+   "depth": 0,
+   "value": [
+    10,
+    53
+   ]
+  },
+  {
+   "name": "bg1",
+   "depth": 0.33,
+   "value": [
+    32,
+    48
+   ]
+  },
+  {
+   "name": "bg2",
+   "depth": 0.67,
+   "value": [
+    29,
+    45
+   ]
+  },
+  {
+   "name": "bg3",
+   "depth": 1,
+   "value": [
+    26,
+    42
+   ]
+  },
+  {
+   "name": "sky",
+   "depth": 1,
+   "value": [
+    17,
+    33
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "id": "sky",
+   "plane": "sky",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "ramp": "r1",
+    "body": 2,
+    "cast": "none"
+   },
+   "tone": 1712944
+  },
+  {
+   "id": "fararches",
+   "plane": "bg3",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.07407,
+     1,
+     0.78519
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r2",
+    "body": 2,
+    "cast": "none"
+   },
+   "tone": 2897990
+  },
+  {
+   "id": "midarcade",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.03704,
+     1,
+     0.20741
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334
+  },
+  {
+   "id": "midpier0",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.00833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier1",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.03833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier2",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.06833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier3",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.09833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier4",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.12833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier5",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.15833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier6",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.18833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier7",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.21833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier8",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.24833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier9",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.27833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier10",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.30833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier11",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.33833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier12",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.36833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier13",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.39833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier14",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.42833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier15",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.45833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier16",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.48833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier17",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.51833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier18",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.54833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier19",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.57833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier20",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.60833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier21",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.63833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier22",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.66833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier23",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.69833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier24",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.72833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier25",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.75833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier26",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.78833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier27",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.81833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier28",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.84833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier29",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.87833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier30",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.90833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier31",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.93833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier32",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.96833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "midpier33",
+   "plane": "bg2",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.99833,
+     0.18519,
+     0.00917,
+     0.67407
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r3",
+    "body": 2,
+    "pattern": {
+     "cell": 0.05,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 3424334,
+   "group": "midpier"
+  },
+  {
+   "id": "backwall",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0,
+     1,
+     0.23704
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264
+  },
+  {
+   "id": "backpier0",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier1",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.05167,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier2",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.10333,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier3",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.155,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier4",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.20667,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier5",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.25833,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier6",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.31,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier7",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.36167,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier8",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.41333,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier9",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.465,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier10",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.51667,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier11",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.56833,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier12",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.62,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier13",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.67167,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier14",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.72333,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier15",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.775,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier16",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.82667,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier17",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.87833,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier18",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.93,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "backpier19",
+   "plane": "bg1",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.98167,
+     0.20741,
+     0.01667,
+     0.65185
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r4",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4082264,
+   "group": "backpier"
+  },
+  {
+   "id": "forevault",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0,
+     1,
+     0.07407
+    ],
+    "edge": {
+     "kind": "chip",
+     "amp": 0.02,
+     "cell": 0.05
+    }
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r5",
+    "body": 2,
+    "cast": "form"
+   },
+   "tone": 922136
+  },
+  {
+   "id": "forepillar0",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.125,
+     0,
+     0.0125,
+     1
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r6",
+    "body": 2,
+    "cast": "form"
+   },
+   "tone": 790550,
+   "group": "forepillar"
+  },
+  {
+   "id": "forepillar1",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.42083,
+     0,
+     0.0125,
+     1
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r6",
+    "body": 2,
+    "cast": "form"
+   },
+   "tone": 790550,
+   "group": "forepillar"
+  },
+  {
+   "id": "forepillar2",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.6375,
+     0,
+     0.0125,
+     1
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r6",
+    "body": 2,
+    "cast": "form"
+   },
+   "tone": 790550,
+   "group": "forepillar"
+  },
+  {
+   "id": "forepillar3",
+   "plane": "fore",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.87917,
+     0,
+     0.0125,
+     1
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r6",
+    "body": 2,
+    "cast": "form"
+   },
+   "tone": 790550,
+   "group": "forepillar"
+  },
+  {
+   "id": "water",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.85926,
+     1,
+     0.14074
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "ramp": "r7",
+    "body": 2,
+    "light": {
+     "reflect": 0.6,
+     "gloss": 0.6
+    },
+    "cast": "form"
+   },
+   "tone": 725273
+  },
+  {
+   "id": "quay0",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0,
+     0.77037,
+     0.16667,
+     0.11852
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay1",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.18667,
+     0.77037,
+     0.1,
+     0.11852
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay2",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.28667,
+     0.74074,
+     0.00333,
+     0.14815
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay3",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.29,
+     0.71111,
+     0.00333,
+     0.17778
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay4",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.29333,
+     0.68148,
+     0.00333,
+     0.20741
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay5",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.29667,
+     0.65185,
+     0.00333,
+     0.23704
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay6",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.3,
+     0.62222,
+     0.11,
+     0.26667
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay7",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.43,
+     0.71111,
+     0.01667,
+     0.17778
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay8",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.46667,
+     0.74074,
+     0.01667,
+     0.14815
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay9",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.50333,
+     0.77037,
+     0.12,
+     0.11852
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay10",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.64667,
+     0.77037,
+     0.11,
+     0.11852
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay11",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.68333,
+     0.71111,
+     0.01,
+     0.17778
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay12",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.75667,
+     0.74074,
+     0.00333,
+     0.14815
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay13",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.76,
+     0.71111,
+     0.00333,
+     0.17778
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay14",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.76333,
+     0.68148,
+     0.00333,
+     0.20741
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay15",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.76667,
+     0.65185,
+     0.08667,
+     0.23704
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay16",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.85333,
+     0.68148,
+     0.00333,
+     0.20741
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay17",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.85667,
+     0.71111,
+     0.00333,
+     0.17778
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay18",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.86,
+     0.74074,
+     0.00333,
+     0.14815
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "quay19",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.86333,
+     0.77037,
+     0.13667,
+     0.11852
+    ]
+   },
+   "form": {
+    "kind": "relief"
+   },
+   "material": {
+    "ramp": "r8",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "slab"
+   },
+   "tone": 4871778,
+   "group": "quay"
+  },
+  {
+   "id": "pier0",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.04583,
+     0.08889,
+     0.00833,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier1",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.15417,
+     0.08889,
+     0.00833,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier2",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.24375,
+     0.08889,
+     0.00917,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier3",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.34833,
+     0.08889,
+     0.00833,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier4",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.45458,
+     0.08889,
+     0.0075,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier5",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.55375,
+     0.08889,
+     0.00917,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier6",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.65833,
+     0.08889,
+     0.00833,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier7",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.71042,
+     0.08889,
+     0.00917,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier8",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.825,
+     0.08889,
+     0.00833,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "pier9",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.91708,
+     0.08889,
+     0.00917,
+     0.68148
+    ]
+   },
+   "form": {
+    "kind": "round",
+    "of": "cylinder"
+   },
+   "material": {
+    "ramp": "r9",
+    "body": 2,
+    "pattern": {
+     "cell": 0.035,
+     "kind": "courses"
+    },
+    "cast": "none"
+   },
+   "tone": 4608608,
+   "group": "pier"
+  },
+  {
+   "id": "door",
+   "plane": "play",
+   "role": "opening",
+   "shape": {
+    "box": [
+     0.96333,
+     0.48889,
+     0.02667,
+     0.28148
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "ramp": "r10",
+    "body": 2,
+    "pattern": {
+     "kind": "boards",
+     "cell": 0.03
+    },
+    "cast": "none"
+   },
+   "tone": 3811872
+  },
+  {
+   "id": "hero",
+   "plane": "play",
+   "role": "mass",
+   "shape": {
+    "box": [
+     0.03,
+     0.66667,
+     0.00667,
+     0.1037
+    ]
+   },
+   "form": {
+    "kind": "flat"
+   },
+   "material": {
+    "ramp": "r11",
+    "body": 2,
+    "cast": "none"
+   },
+   "tone": 5909028,
+   "figure": true
+  }
+ ],
+ "light": {
+  "key": {
+   "azimuth": 125,
+   "elevation": 40,
+   "behind": false,
+   "color": 9414340,
+   "intensity": 0.3
+  },
+  "fill": {
+   "near": 0.24,
+   "far": 0.4
+  },
+  "haze": {
+   "color": 4873844,
+   "from": 0.14,
+   "to": 0.64
+  },
+  "lamps": [
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.09833,
+    "y": 0.66667
+   },
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.25542,
+    "y": 0.65185
+   },
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.375,
+    "y": 0.48889
+   },
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.54167,
+    "y": 0.66667
+   },
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.72208,
+    "y": 0.65185
+   },
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.81667,
+    "y": 0.54815
+   },
+   {
+    "plane": "play",
+    "color": 16757866,
+    "radius": 0.355,
+    "x": 0.92875,
+    "y": 0.65185
+   }
+  ],
+  "mirrors": [
+   {
+    "axis": "y",
+    "line": 0.85926,
+    "plane": "play"
+   }
+  ]
+ },
+ "motion": [],
+ "regions": [
+  {
+   "name": "quay",
+   "box": [
+    0,
+    0.77037,
+    0.16667,
+    0.08889
+   ],
+   "shape": "quay0"
+  },
+  {
+   "name": "backwall",
+   "box": [
+    0.05167,
+    0.23704,
+    0.01667,
+    0.51852
+   ],
+   "shape": "backpier1"
+  }
+ ]
+}
