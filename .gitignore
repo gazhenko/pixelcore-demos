@@ -1,0 +1,16 @@
+# pixelcore skill, installed locally from https://github.com/xikhar/pixelcore
+# (reinstall: npx skills add xikhar/pixelcore -a claude-code, or copy skills/pixelcore/ to .claude/skills/pixelcore/)
+.claude/skills/pixelcore/
+
+# build-process output inside each demo (round sheets, test shots, scratch clips); the round log is kept
+demos/*/shots/*
+!demos/*/shots/LOG.md
+demos/*/out/
+demos/*/clips/
+demos/*/tmp/
+demos/*/.tmp/
+demos/*/.t0
+
+*.log
+node_modules/
+.DS_Store
